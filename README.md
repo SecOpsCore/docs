@@ -129,6 +129,7 @@ Records (ADRs) under `adr/`.
 | `adr/0006-keep-the-api-gateway-as-the-single-http-entry-point.md`     | The gateway in front of the APIs                   | Done    |
 | `adr/0007-keep-the-simulator-in-its-own-repository.md`                | Where the simulator lives                          | Done    |
 | `adr/0008-carry-the-original-payload-inside-the-normalized-event.md`  | Original payload carried inside the event          | Done    |
+| `adr/0009-commit-directly-to-master.md`                               | How changes reach master                           | Done    |
 
 ### Other documents
 
