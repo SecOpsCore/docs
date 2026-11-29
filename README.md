@@ -113,7 +113,7 @@ Records (ADRs) under `adr/`.
 | `./OBSERVABILITY.md`    | Metrics, logs and traces                   | Planned |
 | `./README.md`           | This file                                  | Done    |
 | `./REQUIREMENTS.md`     | Functional and non-functional requirements | Done    |
-| `./ROADMAP.md`          | Phases and milestones                      | Planned |
+| `./ROADMAP.md`          | Phases and milestones                      | Done |
 | `./SLOs.md`             | Service level objectives                   | Planned |
 | `./TESTING_STRATEGY.md` | Test pyramid and tooling                   | Planned |
 
