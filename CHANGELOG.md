@@ -9,6 +9,7 @@ repository uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- `GIT_WORKFLOW.md` with the commit, versioning, tagging and release rules.
 - `ROADMAP.md` with phases, milestones, exit criteria and requirement coverage.
 - ADR-0009: commit directly to master.
 
