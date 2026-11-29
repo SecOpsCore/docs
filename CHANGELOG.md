@@ -7,6 +7,11 @@ repository uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- `ROADMAP.md` with phases, milestones, exit criteria and requirement coverage.
+- ADR-0009: commit directly to master.
+
 ## [0.1.0] - 2026-11-13
 
 First documentation baseline.
@@ -20,7 +25,6 @@ First documentation baseline.
 - `GLOSSARY.md` with domain, messaging, security and observability terms.
 - `README.md` with the architecture overview and the documentation index.
 - `REQUIREMENTS.md` with functional and non-functional requirements and their IDs.
-- `ROADMAP.md` with phases, milestones, exit criteria and requirement coverage.
 - ADR-0001: how decisions are recorded.
 - ADR-0002: multi-repository layout under one GitHub organization.
 - ADR-0003: Kafka for events and RabbitMQ for notification tasks.
