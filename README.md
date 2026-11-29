@@ -107,7 +107,7 @@ Records (ADRs) under `adr/`.
 | `./DEPLOYMENT.md`       | Kubernetes and GitOps flow                 | Planned |
 | `./DEVELOPMENT.md`      | Local development setup                    | Planned |
 | `./EVENT_CATALOG.md`    | Kafka topics and event schemas             | Planned |
-| `./GIT_WORKFLOW.md`     | Branching, commits, versioning and tagging | Planned |
+| `./GIT_WORKFLOW.md`     | Commits, versioning, tags and releases     | Done    |
 | `./GLOSSARY.md`        | Domain terms                               | Done    |
 | `./INCIDENT_RESPONSE.md` | Incident handling and postmortems          | Planned |
 | `./OBSERVABILITY.md`    | Metrics, logs and traces                   | Planned |
@@ -151,7 +151,7 @@ Records (ADRs) under `adr/`.
 - **Diagrams:** Mermaid only, no ASCII art. The style rules are defined in
   `CLAUDE.md`.
 
-The full details will live in `GIT_WORKFLOW.md`.
+The full details are in [`GIT_WORKFLOW.md`](./GIT_WORKFLOW.md).
 
 ## Project status
 
